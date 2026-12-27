@@ -1,0 +1,129 @@
+name: Encontrei um erro
+description: Algo quebrou, travou ou funcionou errado no Shinobi Swarm.
+title: "[Erro] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Valeu por ajudar! Um formulário para cada erro. Troque o título lá em cima por um resumo curto, como `[Erro] Katana não acerta para cima`.
+
+        **Esta página é pública:** não coloque e-mail, senha nem dados pessoais.
+
+  - type: checkboxes
+    id: antes
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Estou na versão mais nova do jogo
+          required: true
+        - label: Olhei as issues abertas e ninguém contou este erro ainda
+          required: true
+
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do jogo
+      description: Aparece no canto de cima do menu, à direita.
+      placeholder: Alpha v10
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Que tipo de erro é?
+      options:
+        - O jogo fechou ou travou
+        - O jogo ficou lento
+        - Jutsu, arma ou fusão
+        - Inimigo ou chefe
+        - Desenho ou animação
+        - Som ou música
+        - Menu, cartas ou configurações
+        - Progresso, ryos ou missões
+        - Placar
+        - Instalação ou launcher
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu?
+      placeholder: Peguei a Katana e o golpe não acertou quem estava em cima de mim.
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria acontecer?
+      placeholder: A meia-lua deveria acertar em cima, na frente e embaixo.
+    validations:
+      required: true
+
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como fazer o erro acontecer de novo?
+      description: Passo a passo. Se não souber, conte o que você estava fazendo na hora.
+      placeholder: |
+        1. Entrei na Vila Oculta com o Shinobi
+        2. Peguei a Katana no nível 3
+        3. Fiquei parado com inimigos em cima
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequencia
+    attributes:
+      label: Com que frequência acontece?
+      options:
+        - Sempre
+        - Às vezes
+        - Só aconteceu uma vez
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mapa
+    attributes:
+      label: Onde foi?
+      options:
+        - Vila Oculta
+        - Clareira do Rio
+        - Campo Aberto
+        - Treino
+        - Fora da partida (menu, launcher ou instalação)
+    validations:
+      required: true
+
+  - type: input
+    id: partida
+    attributes:
+      label: Como estava a partida?
+      description: Ninja, minuto, nível e se era Modo Pesadelo.
+      placeholder: Minato, minuto 8, nível 35, sem Modo Pesadelo
+
+  - type: input
+    id: tecnicas
+    attributes:
+      label: Técnicas que você tinha
+      placeholder: Kunai Marcada de Raio, Rasengan, Katana
+
+  - type: textarea
+    id: imagens
+    attributes:
+      label: Print ou vídeo
+      description: Arraste o arquivo para cá. Ajuda muito, principalmente em erro de desenho.
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: O jogo fechou, travou ou ficou lento?
+      description: |
+        Conte qual é o seu Windows e a placa de vídeo. Se puder, arraste também o arquivo `godot.log`.
+        Para achar: aperte Windows + R, cole `%APPDATA%\Godot\app_userdata\Shinobi Swarm\logs` e dê Enter. Pegue antes de abrir o jogo de novo.
+      placeholder: Windows 11, GTX 1660
