@@ -2,11 +2,15 @@
 
 Jogo de sobrevivência em pixel art, visto de cima, para Windows de 64 bits.
 
-## [Baixar a versão mais nova](https://github.com/luisalvescds/shinobi-swarm/releases/latest/download/Shinobi-Swarm.zip)
+## [Baixar o launcher](https://github.com/luisalvescds/shinobi-swarm/releases/latest/download/Shinobi-Swarm-Launcher.exe)
 
-1. Extraia a pasta inteira (botão direito no .zip > Extrair tudo).
-2. Abra `Shinobi Swarm.exe`.
-3. Se o Windows mostrar um aviso azul: Mais informações > Executar assim mesmo.
+1. Abra o `Shinobi-Swarm-Launcher.exe` e clique em INSTALAR.
+2. Se o Windows mostrar um aviso azul: Mais informações > Executar assim mesmo.
+3. Nas próximas vezes é só clicar em JOGAR. As versões novas chegam sozinhas.
+
+### Prefere sem launcher?
+
+[Baixe o zip](https://github.com/luisalvescds/shinobi-swarm/releases/latest/download/Shinobi-Swarm.zip), extraia a pasta inteira (botão direito > Extrair tudo) e abra `Shinobi Swarm.exe`. Neste caso, cada versão nova precisa ser baixada de novo.
 
 A versão aparece no canto de cima do menu. O que mudou em cada uma está em [Releases](https://github.com/luisalvescds/shinobi-swarm/releases).
 
