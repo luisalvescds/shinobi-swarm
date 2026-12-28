@@ -12,6 +12,6 @@ Jogo de sobrevivência em pixel art, visto de cima, para Windows de 64 bits.
 
 [Baixe o zip](https://github.com/luisalvescds/shinobi-swarm/releases/latest/download/Shinobi-Swarm.zip), extraia a pasta inteira (botão direito > Extrair tudo) e abra `Shinobi Swarm.exe`. Neste caso, cada versão nova precisa ser baixada de novo.
 
-A versão aparece no canto de cima do menu. O que mudou em cada uma está em [Releases](https://github.com/luisalvescds/shinobi-swarm/releases).
+A versão aparece no canto de cima do menu. O que mudou em cada uma está em [Releases](https://github.com/luisalvescds/shinobi-swarm/releases). O que vem pela frente está no [Roadmap](ROADMAP.md).
 
 Jogo de fã, feito para jogar entre amigos. Não é oficial nem está à venda. Feito com Godot Engine.
