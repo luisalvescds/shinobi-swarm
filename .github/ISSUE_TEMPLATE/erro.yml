@@ -25,7 +25,7 @@ body:
     attributes:
       label: Versão do jogo
       description: Aparece no canto de cima do menu, à direita.
-      placeholder: Alpha v15
+      placeholder: Alpha v15.1
     validations:
       required: true
 
