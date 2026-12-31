@@ -1,0 +1,59 @@
+name: Tenho uma sugestão
+description: Uma ideia para melhorar o Shinobi Swarm.
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Valeu pela ideia! Um formulário para cada sugestão. Troque o título lá em cima por um resumo curto, como `[Sugestão] Marcar um lugar no mapa da pausa`. Nem toda ideia entra no jogo, mas todas são lidas.
+
+        **Esta página é pública:** não coloque e-mail, senha nem dados pessoais.
+
+  - type: checkboxes
+    id: antes
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Olhei as issues abertas e ninguém deu esta ideia ainda
+          required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: A ideia é sobre o quê?
+      options:
+        - Jutsu, arma ou fusão
+        - Ninja jogável
+        - Inimigo ou chefe
+        - Mapa ou segredo
+        - Dificuldade ou equilíbrio
+        - Desenho ou animação
+        - Som ou música
+        - Menu, cartas ou configurações
+        - Loja, missões ou recompensas
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+      placeholder: Poder marcar um lugar no mapa da pausa e ver a marca durante a partida.
+    validations:
+      required: true
+
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que o jogo ficaria melhor?
+      placeholder: Quando vejo um segredo longe, me perco no meio da horda e não acho mais.
+    validations:
+      required: true
+
+  - type: textarea
+    id: imagens
+    attributes:
+      label: Imagem ou exemplo
+      description: Se ajudar a explicar, arraste um print ou desenho para cá, ou conte qual jogo ou cena lembra isso.
